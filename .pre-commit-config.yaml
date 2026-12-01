@@ -18,7 +18,7 @@ repos:
       - id: check-executables-have-shebangs
       - id: detect-private-key
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: b0cff962ee693b9e612c097d22e71e0cba127447  # frozen: v0.3.2
+    rev: ca7d5750ec36fb0d6a651bee7f2b9e8a8f3ae776  # frozen: v0.3.8
     hooks:
       - id: rumdl
   - repo: https://github.com/shellcheck-py/shellcheck-py
